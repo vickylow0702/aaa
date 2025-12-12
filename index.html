@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Flower Game 🌸</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+</head>
+<body>
+  <h1>Wedding Flower Game 🌸</h1>
+
+  <div id="input-section" class="card">
+    <input type="text" id="playerName" placeholder="Enter your name" />
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <div id="game-section" class="card hidden">
+    <div id="flowerContainer">
+      <img id="flower" src="images/seed.png" alt="flower" />
+    </div>
+    <button id="waterBtn">Water</button>
+  </div>
+
+  <div id="result-section" class="card hidden">
+    <h2>Leaderboard 🏆</h2>
+    <ol id="leaderboard"></ol>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
